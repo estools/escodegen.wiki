@@ -1,10 +1,10 @@
-Generator
+## Generator
+
+### syntax
 
     escodegen.generate(AST[, options]);
 
-options:
-
-for example,
+### options
 
     {
         format: {
