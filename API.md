@@ -17,28 +17,34 @@
             hexadecimal: false,
             quotes: 'single',
             escapeless: false,
-            compact: false
+            compact: false,
+            parentheses: true,
+            semicolons: true
         },
         parse: null,
         comment: false
     }
 
-* `option.format.indent.style`: indent string (default is 4 space ('    '))
+* `option.format.indent.style`: Indent string. Default is 4 spaces ('    ').
 
-* `option.format.indent.base`: base indent level (default is 0)
+* `option.format.indent.base`: Base indent level. Default is 0.
 
-* `option.format.json`: Enforce JSON format to number and string. This option is stronger than `option.format.hexadecimal` and `option.format.quotes`. For number, `option.format.renumber` is also necessary (default is false)
+* `option.format.json`: Enforce JSON format of numeric and string literals. This option is takes precedence over `option.format.hexadecimal` and `option.format.quotes`. Default is false.
 
-* `option.format.renumber`: Generate more optimized number string (not using number.toString() simply) (default is false)
+* `option.format.renumber`: Try to generate shorter numeric literals than toString() (9.8.1). Default is false.
 
-* `option.format.hexadecimal`: Generate hexadecimal number string. This option needs `option.format.renumber` (default is false)
+* `option.format.hexadecimal`: Generate hexadecimal a numeric literal if it is shorter than its equivalents. Requires `option.format.renumber`. Default is false.
 
-* `option.format.quotes`: Enforce quote to generate string literal. 'single', 'double' or 'auto' should be specified. When 'auto' is specified, escodegen selects quote by which result string is shorter. (default is 'single')
+* `option.format.quotes`: Delimiter to use for string literals. Accepted values are: 'single', 'double', and 'auto'. When 'auto' is specified, escodegen selects a delimiter that results in a shorter literal. Default is 'single'.
 
-* `option.format.escapeless`: Use more aggressive escape sequence on string literal (default is false)
+* `option.format.escapeless`: Escape as few characters in string literals as necessary. Default is false.
 
-* `option.format.compact`: Minifying the output. newline and spaces are removed (default is false)
+* `option.format.compact`: Do not include superfluous whitespace characters and line terminators. Default is false.
 
-* `option.parse`: Mozilla Parser API compatible parse function. If it is provided, generator try to use 'raw' representation. See [esprima raw information](http://esprima.org/doc/index.html#usage)
+* `option.format.parentheses`: Preserve parentheses in new expressions that have no arguments. Default is true.
 
-* `option.comment`: If comments are attached to AST, escodegen emit comments to output code (default is false)
+* `option.format.semicolons`: Preserve semicolons at the end of blocks and programs. Default is true.
+
+* `option.parse`: Mozilla Parser API compatible parse function. If it is provided, generator tries to use the 'raw' representation. See [esprima raw information](http://esprima.org/doc/index.html#usage). Default is null.
+
+* `option.comment`: If comments are attached to AST, escodegen is going to emit comments to output code. Default is false.
