@@ -30,7 +30,7 @@
 
 * `option.format.indent.base`: Base indent level. Default is 0.
 
-* `option.format.json`: Enforce JSON format of numeric and string literals. This option is takes precedence over `option.format.hexadecimal` and `option.format.quotes`. Default is false.
+* `option.format.json`: Enforce JSON format of numeric and string literals. This option takes precedence over `option.format.hexadecimal` and `option.format.quotes`. Default is false.
 
 * `option.format.renumber`: Try to generate shorter numeric literals than toString() (9.8.1). Default is false.
 
