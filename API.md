@@ -53,8 +53,8 @@ Adjust the indentation of multiline comments to keep asterisks vertically aligne
 #### option.format.newline
 New line string. Default is '\n'.
 
-#### option.format.space: ' ',
-White space string. Default is ' '.
+#### option.format.space
+White space string. Default is standard ' ' (\x20).
 
 #### option.format.json
 Enforce JSON format of numeric and string literals. This option takes precedence over `option.format.hexadecimal` and `option.format.quotes`. Default is false.
