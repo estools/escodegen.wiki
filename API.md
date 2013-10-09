@@ -12,8 +12,11 @@ default options,
         format: {
             indent: {
                 style: '    ',
-                base: 0
+                base: 0,
+                adjustMultilineComment: false
             },
+            newline: '\n',
+            space: ' ',
             json: false,
             renumber: false,
             hexadecimal: false,
@@ -21,7 +24,12 @@ default options,
             escapeless: false,
             compact: false,
             parentheses: true,
-            semicolons: true
+            semicolons: true,
+            safeConcatenation: false
+        },
+        moz: {
+            starlessGenerator: false,
+            parenthesizedComprehensionBlock: false
         },
         parse: null,
         comment: false,
@@ -38,6 +46,15 @@ Indent string. Default is 4 spaces ('    ').
 
 #### option.format.indent.base
 Base indent level. Default is 0.
+
+#### option.format.indent.adjustMultilineComment
+Adjust the indentation of multiline comments to keep asterisks vertically aligned. Default is false.
+
+#### option.format.newline
+New line string. Default is '\n'.
+
+#### option.format.space: ' ',
+White space string. Default is ' '.
 
 #### option.format.json
 Enforce JSON format of numeric and string literals. This option takes precedence over `option.format.hexadecimal` and `option.format.quotes`. Default is false.
