@@ -1,2 +1,2 @@
-- [[API]]: API document
-- [[CST Proposals]]: Concrete Syntax Tree Proposals
+- [[API]]
+- [[CST Proposals]]
