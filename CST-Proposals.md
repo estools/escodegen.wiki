@@ -1,4 +1,4 @@
-Now discussed at #133.
+Now discussed at [#133](https://github.com/Constellation/escodegen/pull/133).
 
 ## Proposal: CST By Extending/Annotating AST
 
