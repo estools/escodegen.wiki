@@ -36,6 +36,7 @@ default options,
         sourceMap: undefined,
         sourceMapRoot: null,
         sourceMapWithCode: false,
+        sourceContent: originalSource,
         directive: false,
         verbatim: undefined
     }
@@ -86,8 +87,16 @@ Mozilla Parser API compatible parse function. If it is provided, generator tries
 #### option.comment
 If comments are attached to AST, escodegen is going to emit comments to output code. Default is false.
 
-#### option.sourceMap, option.sourceMapRoot and option.sourceMapWithCode
-`sourceMap` is the source maps's source filename. If a non-empty string value is provided, generate a source map, using the given string as the filename for the generated source that the source map is associated with. For more information about source map itself, see [source map library document](https://github.com/mozilla/source-map), [V3 draft](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/edit?hl=en_US&pli=1) and [HTML5Rocks introduction](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/). Default is `undefined`. `sourceMapRoot` is the source root for the source map (see the [Mozilla documentation](https://github.com/mozilla/source-map)). If `sourceMapWithCode` is truthy, an object is returned from `generate()` of the form: `{ code: .. , map: .. }`.
+#### `option.sourceMap`, `option.sourceMapRoot`, `option.sourceMapWithCode`, `option.sourceContent`
+
+`sourceMap` is the source maps's source filename, that's a name that will show up in the browser debugger
+for the generated source (if source-maps is enabled). If a non-empty string value is provided, generate a source map. If `sourceMapWithCode` is `true` generator returns `output` hash, where `output.map` is a
+source-map representation, which can be serialized as `output.map.toString()`. `output.code` is a string
+with generated JS code (note that it's not going to have `//@ sourceMappingURL` comment in it). Optionally `option.sourceContent` string can be passed (which represents original source of the file, for example
+it could be a source of coffeescript from which JS is being generated), if provided generated source map
+will have original source embedded in it. Optionally `option.sourceMapRoot` can be provided, in which case
+`option.sourceMap` will be treated as relative to it. For more information about source map itself, see
+[source map library document](https://github.com/mozilla/source-map), [V3 draft](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/edit?hl=en_US&pli=1) and [HTML5Rocks introduction](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/). Default is `undefined`. `sourceMapRoot` is the source root for the source map (see the [Mozilla documentation](https://github.com/mozilla/source-map)). If `sourceMapWithCode` is truthy, an object is returned from `generate()` of the form: `{ code: .. , map: .. }`.
 
 #### option.directive
 Recognize `DirectiveStatement` and distinguish it from `ExpressionStatement`
