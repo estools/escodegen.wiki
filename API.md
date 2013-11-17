@@ -87,7 +87,7 @@ Mozilla Parser API compatible parse function. If it is provided, generator tries
 #### option.comment
 If comments are attached to AST, escodegen is going to emit comments to output code. Default is false.
 
-#### `option.sourceMap`, `option.sourceMapRoot`, `option.sourceMapWithCode`, `option.sourceContent`
+#### option.sourceMap, option.sourceMapRoot, option.sourceMapWithCode & option.sourceContent
 
 `sourceMap` is the source maps's source filename, that's a name that will show up in the browser debugger
 for the generated source (if source-maps is enabled). If a non-empty string value is provided, generate a source map. If `sourceMapWithCode` is `true` generator returns `output` hash, where `output.map` is a
