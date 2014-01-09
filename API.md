@@ -29,7 +29,8 @@ default options,
         },
         moz: {
             starlessGenerator: false,
-            parenthesizedComprehensionBlock: false
+            parenthesizedComprehensionBlock: false,
+            comprehensionExpressionStartsWithAssignment: false
         },
         parse: null,
         comment: false,
