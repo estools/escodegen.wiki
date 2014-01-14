@@ -1,7 +1,7 @@
 The source map options can be a little hairy and confusing, so here's
 a quick guide to help ease the pain.
 
-## Source Map Options
+### Options
 
 Escodegen supports generating source maps via four options, shown here
 with their defaults:
@@ -59,7 +59,7 @@ When `sourceMap` is set to a string (e.g. filename), this can be set to
 a string containing the file's source code, and it will be embedded in
 the source map itself.
 
-## Source Map Output
+### Source Map Output
 
 The outputted source map (regardless of the the `sourceMapWithCode` option)
 is a `SourceMapGenerator` from the [Mozilla source-map library](https://github.com/mozilla/source-map).
@@ -68,7 +68,7 @@ See the readme file for further information on how to use this object.
 In most cases, you'll simply want to call `.toString()` on it, which will
 generate a valid source map JSON string that you can write to a file.
 
-## Gotchas
+### Gotchas
 
 If using the `sourceMapWithCode` option, the generated code will **not**
 be "linked" to the source map file.  You'll have to do that yourself, and
@@ -77,7 +77,7 @@ you have two different ways of accomplishing it:
  1.  Use an HTTP header when serving the JS file (`X-SourceMap: /path/to/file.js.map`)
  2.  Append a comment to the JS file (`//# sourceMappingUrl=/path/to/file.js.map`)
 
-## Examples
+### Examples
 
 **Using the [Acorn](https://github.com/marijnh/acorn) parser**
 
@@ -190,9 +190,7 @@ var map = output.map.toString();
 // appropriate.
 ```
 
-## Further Information
-
-Some relevant reading:
+### Further Reading
 
 [HTML5 Rocks](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/)
 
