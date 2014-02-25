@@ -33,7 +33,7 @@ default options,
             comprehensionExpressionStartsWithAssignment: false
         },
         parse: null,
-        comment: false,
+        comments: false,
         sourceMap: undefined,
         sourceMapRoot: null,
         sourceMapWithCode: false,
@@ -85,7 +85,7 @@ Preserve semicolons at the end of blocks and programs. Default is true.
 #### option.parse
 Mozilla Parser API compatible parse function. If it is provided, generator tries to use the 'raw' representation. See [esprima raw information](http://esprima.org/doc/index.html#usage). Default is null.
 
-#### option.comment
+#### option.comments
 If comments are attached to AST, escodegen is going to emit comments to output code. Default is false.
 
 #### option.sourceMap, option.sourceMapRoot, option.sourceMapWithCode & option.sourceContent
