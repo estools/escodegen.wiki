@@ -119,3 +119,18 @@ generates
 ```js
 2e2
 ```
+
+Also, an object can be assigned in `'x-verbatim-property'` property.
+
+```js
+escodegen.generate({
+    type: 'Literal',
+    value: 200,
+    'x-verbatim-property': {
+        content : '2e2',
+        precedence : escodegen.Precedence.Primary
+    }
+}, { verbatim: 'x-verbatim-property' });
+```
+
+For more detail on `verbatim`, refer to [More user-controllable `verbatim` property · Issue #173 · Constellation/escodegen](https://github.com/Constellation/escodegen/issues/173 "More user-controllable `verbatim` property · Issue #173 · Constellation/escodegen")
