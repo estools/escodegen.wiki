@@ -133,4 +133,4 @@ escodegen.generate({
 }, { verbatim: 'x-verbatim-property' });
 ```
 
-For more detail on `verbatim`, refer to [More user-controllable `verbatim` property · Issue #173 · Constellation/escodegen](https://github.com/Constellation/escodegen/issues/173 "More user-controllable `verbatim` property · Issue #173 · Constellation/escodegen")
+For more detail on `verbatim`, refer to [More user-controllable `verbatim` property · Issue #173](https://github.com/Constellation/escodegen/issues/173 "More user-controllable `verbatim` property · Issue #173 · Constellation/escodegen")
