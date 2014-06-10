@@ -44,7 +44,7 @@ default options,
 ```
 
 #### option.format.indent.style
-Indent string. Default is 4 spaces ('    ').
+Indent string. Default is 4 spaces (`'    '`).
 
 #### option.format.indent.base
 Base indent level. Default is 0.
