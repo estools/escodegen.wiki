@@ -99,7 +99,7 @@ var map = output.map.toString(); // Generated source map JSON
 **Using the [Esprima](http://esprima.org/) parser**
 
 ```javascript
-var ast = esprima.parse('var a = 1' {
+var ast = esprima.parse('var a = 1', {
   loc: true,
   source: 'my_file.js'
 });
