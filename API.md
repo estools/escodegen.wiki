@@ -84,7 +84,7 @@ Preserve parentheses in new expressions that have no arguments. Default is true.
 Preserve semicolons at the end of blocks and programs. Default is true.
 
 #### option.parse
-Mozilla Parser API compatible parse function. If it is provided, generator tries to use the 'raw' representation. See [esprima raw information](http://esprima.org/doc/index.html#usage). Default is null.
+Mozilla Parser API compatible parse function, e.g., the `parse` function exported by esprima. If it is provided, generator tries to use the 'raw' representation. See [esprima raw information](http://esprima.org/doc/index.html#usage). Default is null.
 
 #### option.comment
 If comments are attached to AST, escodegen is going to emit comments to output code. Default is false.
