@@ -33,7 +33,7 @@ For example, with the following config:
 ```javascript
 {
   sourceMap: 'foo.js',
-  sourceRoot '/static/js'
+  sourceRoot: '/static/js'
 }
 ```
 
