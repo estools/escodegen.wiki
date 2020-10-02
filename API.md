@@ -44,6 +44,11 @@ default options,
     }
 ```
 
+#### option.format
+
+ - `escodegen.FORMAT_DEFAULTS` - a preset with default format options, see above.
+ - `escodegen.FORMAT_MINIFY` - a preset with compact format options.
+
 #### option.format.indent.style
 Indent string. Default is 4 spaces ('&nbsp;&nbsp;&nbsp;&nbsp;').
 
